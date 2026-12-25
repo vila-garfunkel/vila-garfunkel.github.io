@@ -841,187 +841,49 @@
           </p>
           <div class="project-grid">
             <article class="project-card">
-              <div class="project-type">Homelab · Infrastructure & DevOps</div>
-              <h3>Infrastructure & DevOps Homelab</h3>
-              <div class="meta">
-                Jan 2026 · Architecture & exploration phase
-              </div>
-              <p>
-                Built a self-managed Linux environment to explore service
-                deployment, system administration, reverse proxies, API
-                boundaries, and network security.
-              </p>
-              <ul>
-                <li>
-                  Installed and configured foundational services including
-                  <strong>Nginx</strong>, <strong>GitLab</strong>,
-                  <strong>Ollama</strong>, and open-source ChatUI using raw
-                  configurations and containerization.
-                </li>
-                <li>
-                  Applied reverse-proxy and gateway patterns to define API
-                  boundaries and manage traffic between applications.
-                </li>
-                <li>
-                  Mapped system dependencies and focused on securing local
-                  networking resources from the foundation up.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Linux</span><span class="tag">Nginx</span>
-                <span class="tag">GitLab</span><span class="tag">Ollama</span>
-                <span class="tag">Containers</span
-                ><span class="tag">Networking</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-type">Homelab · Networking</div>
-              <h3>VPN Implementation for Secure Remote Network Access</h3>
-              <div class="meta">Feb 2026 – Mar 2026</div>
-              <p>
-                Designed a self-managed VPN environment with client-side
-                encryption keys, firewall rules, port forwarding, DNS, DHCP, and
-                name-based virtual hosting.
-              </p>
-              <ul>
-                <li>
-                  Established self-managed VPN servers for cross-location
-                  accessibility using client-side encryption keys.
-                </li>
-                <li>
-                  Implemented custom firewall settings and port forwarding to
-                  secure the infrastructure.
-                </li>
-                <li>
-                  Configured DNS and DHCP for URL-based access through
-                  <strong>Nginx</strong> name-based virtual hosting.
-                </li>
-                <li>
-                  Applied LAN and WAN networking concepts alongside firewall
-                  management principles.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">VPN</span><span class="tag">Networking</span>
-                <span class="tag">Firewall</span><span class="tag">DNS</span>
-                <span class="tag">DHCP</span
-                ><span class="tag">Network Security</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-type">Homelab · Mobile platform</div>
-              <h3>Personal Network Monitoring & Control Dashboard</h3>
-              <div class="meta">Feb 2026 – Present</div>
-              <p>
-                Built a mobile dashboard for local network monitoring and
-                control, including access-list control, remote power management,
-                and firmware-update workflows.
-              </p>
-              <ul>
-                <li>
-                  Implemented automation scripts for access-list control, remote
-                  power management, and firmware updating.
-                </li>
-                <li>
-                  Integrated network configuration capabilities covering DNS,
-                  DHCP, VPN, LAN/WAN concepts, and firewall management.
-                </li>
-                <li>
-                  Reviewed and refined AI-generated code using
-                  <strong>Zed Editor</strong> to improve security and
-                  maintainability.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Angular</span
-                ><span class="tag">Angular Signals</span>
-                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
-                <span class="tag">Scripting</span
-                ><span class="tag">Network Configuration</span>
-              </div>
-            </article>
-
-            <article class="project-card">
               <div class="project-type">
-                Homelab · Mobile platform · Network safety
+                Cross-platform · AI workflow assistant & agent harness
               </div>
-              <h3>Custom Kid Internet Control</h3>
-              <div class="meta">Mar 2026</div>
+              <h3>AskSeer</h3>
+              <div class="meta">Dec 2026 – Present · Web, mobile & desktop</div>
               <p>
-                Developed a mobile platform for network monitoring and firewall
-                automation using <strong>Angular</strong>,
-                <strong>Capacitor</strong>, and
-                <strong>Ionic Framework</strong>.
+                A multiplatform <strong>agent harness</strong> and LLM/AI
+                workflow assistant built with <strong>Angular</strong> and
+                <strong>TypeScript</strong>, running as a web app, a mobile app
+                via <strong>Capacitor</strong>, and a desktop app via
+                <strong>Electron</strong> from a single codebase.
               </p>
               <ul>
                 <li>
-                  Configured firewall rules to enable time-based controls for
-                  registered child devices.
+                  Connected <strong>Ollama</strong> for local LLM-powered chat
+                  with model selection and streaming responses.
                 </li>
                 <li>
-                  Managed network monitoring configurations to support safer
-                  browsing environments.
+                  Integrated <strong>MCP</strong> (Model Context Protocol) so
+                  AI workflows can discover and invoke tools, with a stdio
+                  bridge in the Electron shell for local MCP servers.
                 </li>
                 <li>
-                  Applied Angular Signals for reactive state management within
-                  the application.
-                </li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Angular</span
-                ><span class="tag">Angular Signals</span>
-                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
-                <span class="tag">Firewall Management</span
-                ><span class="tag">Device Management</span>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-type">
-                Homelab · Mobile platform · Productivity
-              </div>
-              <h3>Custom Grocery List</h3>
-              <div class="meta">Jun 2026 – Present</div>
-              <p>
-                Created a hybrid grocery application with reusable components,
-                layered entities and DTOs, local data handling, barcode
-                scanning, and local-LLM-powered suggestions.
-              </p>
-              <ul>
-                <li>
-                  Developed reusable components and utilities using
-                  <strong>Angular Signals</strong> for consistent state
-                  management and data flow.
+                  Built sandboxed working-directory file tools in the Electron
+                  main process, rejecting path traversal, absolute paths, and
+                  symlink escapes.
                 </li>
                 <li>
-                  Designed entity classes and DTOs for consistent data handling
-                  across application layers, backed by <strong>SQLite</strong>.
-                </li>
-                <li>
-                  Integrated local LLMs through the <strong>Ollama API</strong>
-                  for suggestion generation and content enrichment.
-                </li>
-                <li>
-                  Reviewed and refined AI-generated code for security,
-                  maintainability, and engineering best practices.
-                </li>
-                <li>
-                  Integrated Moment.js and html5-qrcode for date formatting and
-                  barcode scanning.
+                  Used signal-based reactive state management with standalone
+                  components, plus Supabase authentication.
                 </li>
               </ul>
               <div class="tags">
                 <span class="tag">Angular</span
                 ><span class="tag">TypeScript</span>
-                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
-                <span class="tag">SQLite</span
-                ><span class="tag">Ollama API</span>
-                <span class="tag">Barcode Scanning</span>
+                <span class="tag">Electron</span
+                ><span class="tag">Capacitor</span>
+                <span class="tag">Ollama</span><span class="tag">MCP</span>
+                <span class="tag">Supabase</span
+                ><span class="tag">AI Workflow Assistant</span
+                ><span class="tag">AI-assisted Development</span>
               </div>
             </article>
-
             <article class="project-card">
               <div class="project-type">Desktop · AI productivity platform</div>
               <h3>Workflow Catalyst</h3>
@@ -1073,49 +935,181 @@
                 <span class="tag">Tool Calling</span><span class="tag">Batch Processing</span>
               </div>
             </article>
-
             <article class="project-card">
               <div class="project-type">
-                Cross-platform · AI workflow assistant & agent harness
+                Homelab · Mobile platform · Productivity
               </div>
-              <h3>AskSeer</h3>
-              <div class="meta">Dec 2026 – Present · Web, mobile & desktop</div>
+              <h3>Custom Grocery List</h3>
+              <div class="meta">Jun 2026 – Present</div>
               <p>
-                A multiplatform <strong>agent harness</strong> and LLM/AI
-                workflow assistant built with <strong>Angular</strong> and
-                <strong>TypeScript</strong>, running as a web app, a mobile app
-                via <strong>Capacitor</strong>, and a desktop app via
-                <strong>Electron</strong> from a single codebase.
+                Created a hybrid grocery application with reusable components,
+                layered entities and DTOs, local data handling, barcode
+                scanning, and local-LLM-powered suggestions.
               </p>
               <ul>
                 <li>
-                  Connected <strong>Ollama</strong> for local LLM-powered chat
-                  with model selection and streaming responses.
+                  Developed reusable components and utilities using
+                  <strong>Angular Signals</strong> for consistent state
+                  management and data flow.
                 </li>
                 <li>
-                  Integrated <strong>MCP</strong> (Model Context Protocol) so
-                  AI workflows can discover and invoke tools, with a stdio
-                  bridge in the Electron shell for local MCP servers.
+                  Designed entity classes and DTOs for consistent data handling
+                  across application layers, backed by <strong>SQLite</strong>.
                 </li>
                 <li>
-                  Built sandboxed working-directory file tools in the Electron
-                  main process, rejecting path traversal, absolute paths, and
-                  symlink escapes.
+                  Integrated local LLMs through the <strong>Ollama API</strong>
+                  for suggestion generation and content enrichment.
                 </li>
                 <li>
-                  Used signal-based reactive state management with standalone
-                  components, plus Supabase authentication.
+                  Reviewed and refined AI-generated code for security,
+                  maintainability, and engineering best practices.
+                </li>
+                <li>
+                  Integrated Moment.js and html5-qrcode for date formatting and
+                  barcode scanning.
                 </li>
               </ul>
               <div class="tags">
                 <span class="tag">Angular</span
                 ><span class="tag">TypeScript</span>
-                <span class="tag">Electron</span
-                ><span class="tag">Capacitor</span>
-                <span class="tag">Ollama</span><span class="tag">MCP</span>
-                <span class="tag">Supabase</span
-                ><span class="tag">AI Workflow Assistant</span
-                ><span class="tag">AI-assisted Development</span>
+                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
+                <span class="tag">SQLite</span
+                ><span class="tag">Ollama API</span>
+                <span class="tag">Barcode Scanning</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-type">
+                Homelab · Mobile platform · Network safety
+              </div>
+              <h3>Custom Kid Internet Control</h3>
+              <div class="meta">Mar 2026</div>
+              <p>
+                Developed a mobile platform for network monitoring and firewall
+                automation using <strong>Angular</strong>,
+                <strong>Capacitor</strong>, and
+                <strong>Ionic Framework</strong>.
+              </p>
+              <ul>
+                <li>
+                  Configured firewall rules to enable time-based controls for
+                  registered child devices.
+                </li>
+                <li>
+                  Managed network monitoring configurations to support safer
+                  browsing environments.
+                </li>
+                <li>
+                  Applied Angular Signals for reactive state management within
+                  the application.
+                </li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Angular</span
+                ><span class="tag">Angular Signals</span>
+                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
+                <span class="tag">Firewall Management</span
+                ><span class="tag">Device Management</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-type">Homelab · Mobile platform</div>
+              <h3>Personal Network Monitoring & Control Dashboard</h3>
+              <div class="meta">Feb 2026 – Present</div>
+              <p>
+                Built a mobile dashboard for local network monitoring and
+                control, including access-list control, remote power management,
+                and firmware-update workflows.
+              </p>
+              <ul>
+                <li>
+                  Implemented automation scripts for access-list control, remote
+                  power management, and firmware updating.
+                </li>
+                <li>
+                  Integrated network configuration capabilities covering DNS,
+                  DHCP, VPN, LAN/WAN concepts, and firewall management.
+                </li>
+                <li>
+                  Reviewed and refined AI-generated code using
+                  <strong>Zed Editor</strong> to improve security and
+                  maintainability.
+                </li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Angular</span
+                ><span class="tag">Angular Signals</span>
+                <span class="tag">Ionic</span><span class="tag">Capacitor</span>
+                <span class="tag">Scripting</span
+                ><span class="tag">Network Configuration</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-type">Homelab · Networking</div>
+              <h3>VPN Implementation for Secure Remote Network Access</h3>
+              <div class="meta">Feb 2026 – Mar 2026</div>
+              <p>
+                Designed a self-managed VPN environment with client-side
+                encryption keys, firewall rules, port forwarding, DNS, DHCP, and
+                name-based virtual hosting.
+              </p>
+              <ul>
+                <li>
+                  Established self-managed VPN servers for cross-location
+                  accessibility using client-side encryption keys.
+                </li>
+                <li>
+                  Implemented custom firewall settings and port forwarding to
+                  secure the infrastructure.
+                </li>
+                <li>
+                  Configured DNS and DHCP for URL-based access through
+                  <strong>Nginx</strong> name-based virtual hosting.
+                </li>
+                <li>
+                  Applied LAN and WAN networking concepts alongside firewall
+                  management principles.
+                </li>
+              </ul>
+              <div class="tags">
+                <span class="tag">VPN</span><span class="tag">Networking</span>
+                <span class="tag">Firewall</span><span class="tag">DNS</span>
+                <span class="tag">DHCP</span
+                ><span class="tag">Network Security</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-type">Homelab · Infrastructure & DevOps</div>
+              <h3>Infrastructure & DevOps Homelab</h3>
+              <div class="meta">
+                Jan 2026 · Architecture & exploration phase
+              </div>
+              <p>
+                Built a self-managed Linux environment to explore service
+                deployment, system administration, reverse proxies, API
+                boundaries, and network security.
+              </p>
+              <ul>
+                <li>
+                  Installed and configured foundational services including
+                  <strong>Nginx</strong>, <strong>GitLab</strong>,
+                  <strong>Ollama</strong>, and open-source ChatUI using raw
+                  configurations and containerization.
+                </li>
+                <li>
+                  Applied reverse-proxy and gateway patterns to define API
+                  boundaries and manage traffic between applications.
+                </li>
+                <li>
+                  Mapped system dependencies and focused on securing local
+                  networking resources from the foundation up.
+                </li>
+              </ul>
+              <div class="tags">
+                <span class="tag">Linux</span><span class="tag">Nginx</span>
+                <span class="tag">GitLab</span><span class="tag">Ollama</span>
+                <span class="tag">Containers</span
+                ><span class="tag">Networking</span>
               </div>
             </article>
           </div>
